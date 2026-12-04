@@ -1,0 +1,9 @@
+# Local env / secrets: NEVER commit these
+*.env
+.env*
+*.pem
+.aws/
+
+# OS / editor
+.DS_Store
+.vscode/
