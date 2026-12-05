@@ -7,4 +7,6 @@ export GITHUB_USER=Naoura235
 export GITHUB_REPO=demo-web
 export SG_ID=sg-0a5458d33342cdff9
 export INSTANCE_ID=i-0053fd383f6648f37
-export PUBLIC_IP=15.237.26.180
+export PUBLIC_IP=52.47.164.140
+export INSTANCE_ID=i-070e9ba9b19e6d718
+export PUBLIC_IP=13.39.14.165
