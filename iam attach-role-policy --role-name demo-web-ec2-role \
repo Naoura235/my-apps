@@ -1,0 +1,21 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "demo-web-ec2-role",
+        "RoleId": "AROA2UC3CXZRK3YSJJCQF",
+        "Arn": "arn:aws:iam::730335460962:role/demo-web-ec2-role",
+        "CreateDate": "2026-12-04T17:59:05+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "ec2.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        }
+    }
+}

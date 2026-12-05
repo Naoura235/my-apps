@@ -1,0 +1,10 @@
+export AWS_REGION=eu-west-3                      # Paris, change if you use another region
+export AWS_ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
+export ECR_REPO=demo-web
+export ECR_REGISTRY=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com
+export ECR_URI=$ECR_REGISTRY/$ECR_REPO
+export GITHUB_USER=Naoura235
+export GITHUB_REPO=demo-web
+export SG_ID=sg-0a5458d33342cdff9
+export INSTANCE_ID=i-0053fd383f6648f37
+export PUBLIC_IP=15.237.26.180
