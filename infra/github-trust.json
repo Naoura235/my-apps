@@ -7,8 +7,10 @@
     },
     "Action": "sts:AssumeRoleWithWebIdentity",
     "Condition": {
-      "StringEquals": { "token.actions.githubusercontent.com:aud": "sts.amazonaws.com" },
-      "StringLike":   { "token.actions.githubusercontent.com:sub": "repo:Naoura235/demo-web:ref:refs/heads/main" }
+      "StringEquals": {
+        "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+        "token.actions.githubusercontent.com:sub": "repo:Naoura235@121610178/my-apps@1483818679:ref:refs/heads/main"
+      }
     }
   }]
 }
